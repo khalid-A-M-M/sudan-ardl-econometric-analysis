@@ -1,0 +1,3 @@
+Test,Statistic,df,Prob.
+Jarque-Bera Normality Test,6.52023257328746,2,0.03838393421913355
+Durbin-Watson Residual Statistic,1.9848989071196184,,

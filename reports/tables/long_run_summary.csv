@@ -1,0 +1,14 @@
+Statistic,Value
+Dependent Variable,GDP_Growth
+Method,Least Squares
+Included observations,43
+R-squared,0.029679964657175262
+Adjusted R-squared,-0.018836037109965842
+S.E. of regression,5.87782816917822
+Sum squared resid,1381.9545594553992
+Log likelihood,-135.62051809582755
+F-statistic,0.6117561954018408
+Prob(F-statistic),0.5473939300371349
+Durbin-Watson stat,1.5175221826285363
+Akaike info criterion,6.447465957945468
+Schwarz criterion,6.570340384621763
