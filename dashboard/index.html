@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sudan Macroeconomic ARDL Analysis | Dashboard</title>
+    <meta name="description" content="Interactive dashboard for the Sudan ARDL econometric study on inflation, trade openness and GDP growth (World Bank annual 1980–2022)." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="topbar">
+        <div class="brand">
+          <h1>Sudan Macroeconomic ARDL Analysis</h1>
+          <p>Interactive econometrics dashboard &middot; ARDL + ECM model, World Bank annual 1980–2022 (43 obs)</p>
+        </div>
+        <span class="live-pill"><span class="dot"></span> Live preview &middot; public dataset</span>
+      </header>
+
+      <section class="filters" aria-label="Variable toggle">
+        <div class="filter">
+          <label for="varSelect">Time-series variable</label>
+          <select id="varSelect" class="filter-select">
+            <option value="GDP_Growth">GDP Growth (%)</option>
+            <option value="Inflation">Inflation (%)</option>
+            <option value="Trade_Openness">Trade Openness (%)</option>
+          </select>
+        </div>
+        <div class="filter">
+          <label for="scaleSelect">Y-axis scale</label>
+          <select id="scaleSelect" class="filter-select">
+            <option value="linear">Linear</option>
+            <option value="log">Log</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="kpi-grid" aria-label="Key metrics">
+        <article class="kpi-card">
+          <div class="label">Latest GDP Growth (2022)</div>
+          <div class="value" id="gdpKpi">—</div>
+          <div class="sub" id="gdpSub">answers: short-run output performance</div>
+        </article>
+        <article class="kpi-card">
+          <div class="label">Average Inflation</div>
+          <div class="value" id="inflKpi">—</div>
+          <div class="sub" id="inflSub">answers: average price-stability pressure</div>
+        </article>
+        <article class="kpi-card">
+          <div class="label">Latest Trade Openness (2022)</div>
+          <div class="value" id="tradeKpi">—</div>
+          <div class="sub" id="tradeSub">answers: integration with world markets</div>
+        </article>
+        <article class="kpi-card">
+          <div class="label">ARDL R-squared</div>
+          <div class="value" id="r2Kpi">—</div>
+          <div class="sub" id="r2Sub">answers: in-sample model fit (0.218)</div>
+        </article>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2 id="tsTitle">Macro time series</h2>
+          <p class="hint" id="tsHint">Annual path of the selected variable. Hover points for year and value.</p>
+          <svg id="chartTs" class="chart"></svg>
+        </article>
+        <article class="panel">
+          <h2>Model fit statistics</h2>
+          <p class="hint">Goodness-of-fit for the ARDL long-run and ECM short-run specifications.</p>
+          <div id="fitCards"></div>
+        </article>
+      </section>
+
+      <h2 class="section-title">Long-run equation</h2>
+      <article class="panel">
+        <p class="hint">Estimated long-run cointegrating relationship for GDP Growth. Significant coefficients (p &lt; 0.05) are highlighted.</p>
+        <div id="longRunTable"></div>
+      </article>
+
+      <h2 class="section-title">Unit-root (ADF) tests</h2>
+      <article class="panel">
+        <p class="hint">Augmented Dickey–Fuller tests at level and first difference. A series is stationary once its first-difference p-value is &lt; 0.05.</p>
+        <div id="unitRootTable"></div>
+      </article>
+
+      <h2 class="section-title">Descriptive statistics</h2>
+      <article class="panel">
+        <p class="hint">Summary statistics for all series over 1980–2022.</p>
+        <div id="descTable"></div>
+      </article>
+
+      <footer class="footer">
+        Public dashboard &middot; Sudan ARDL econometric study (PhD style) &middot; World Bank annual data &middot; no PII published.
+      </footer>
+    </div>
+
+    <div id="chartTooltip" class="chart-tooltip" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

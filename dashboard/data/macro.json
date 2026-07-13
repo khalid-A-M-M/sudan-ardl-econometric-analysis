@@ -1,0 +1,260 @@
+[
+  {
+    "Year": 1980,
+    "GDP_Growth": 1.52431014444207,
+    "Inflation": 25.3523690119419,
+    "Trade_Openness": 33.7362318192989
+  },
+  {
+    "Year": 1981,
+    "GDP_Growth": 7.43756366745045,
+    "Inflation": 24.5757243336576,
+    "Trade_Openness": 33.2784239338425
+  },
+  {
+    "Year": 1982,
+    "GDP_Growth": 5.95866643249556,
+    "Inflation": 25.7128797492595,
+    "Trade_Openness": 34.3915343915344
+  },
+  {
+    "Year": 1983,
+    "GDP_Growth": 2.06250168867739,
+    "Inflation": 30.5877747791383,
+    "Trade_Openness": 31.77807686556
+  },
+  {
+    "Year": 1984,
+    "GDP_Growth": -5.00890676951549,
+    "Inflation": 34.14634146336,
+    "Trade_Openness": 24.9596889978574
+  },
+  {
+    "Year": 1985,
+    "GDP_Growth": -6.28104357777349,
+    "Inflation": 45.40750323421,
+    "Trade_Openness": 17.6291009158533
+  },
+  {
+    "Year": 1986,
+    "GDP_Growth": 5.41381101301441,
+    "Inflation": 24.453490125132,
+    "Trade_Openness": 12.9605041517211
+  },
+  {
+    "Year": 1987,
+    "GDP_Growth": 14.2208845898774,
+    "Inflation": 20.557237745391,
+    "Trade_Openness": 16.6482910694598
+  },
+  {
+    "Year": 1988,
+    "GDP_Growth": -0.331091817526797,
+    "Inflation": 64.7005631001051,
+    "Trade_Openness": 11.4879438435908
+  },
+  {
+    "Year": 1989,
+    "GDP_Growth": 8.93139368961116,
+    "Inflation": 66.7203219315898,
+    "Trade_Openness": 14.688098488112
+  },
+  {
+    "Year": 1990,
+    "GDP_Growth": -5.47005377383857,
+    "Inflation": 65.1580979966203,
+    "Trade_Openness": 11.0908904749794
+  },
+  {
+    "Year": 1991,
+    "GDP_Growth": 7.51091035393294,
+    "Inflation": 123.578126902936,
+    "Trade_Openness": 15.0729562327699
+  },
+  {
+    "Year": 1992,
+    "GDP_Growth": 6.57786138499603,
+    "Inflation": 117.624468896394,
+    "Trade_Openness": 19.6706332930978
+  },
+  {
+    "Year": 1993,
+    "GDP_Growth": 4.56874918954713,
+    "Inflation": 101.380423763812,
+    "Trade_Openness": 11.4660832437785
+  },
+  {
+    "Year": 1994,
+    "GDP_Growth": 1.00622924788334,
+    "Inflation": 115.398144292738,
+    "Trade_Openness": 14.610015048858
+  },
+  {
+    "Year": 1995,
+    "GDP_Growth": 5.99709226051246,
+    "Inflation": 68.3751929485422,
+    "Trade_Openness": 14.7723984872323
+  },
+  {
+    "Year": 1996,
+    "GDP_Growth": 5.9191237633176,
+    "Inflation": 132.823777374139,
+    "Trade_Openness": 20.0298432137309
+  },
+  {
+    "Year": 1997,
+    "GDP_Growth": 18.3126571850273,
+    "Inflation": 47.1685369647197,
+    "Trade_Openness": 17.858606720307
+  },
+  {
+    "Year": 1998,
+    "GDP_Growth": 4.30850425525036,
+    "Inflation": 24.6218785461586,
+    "Trade_Openness": 21.8751479870534
+  },
+  {
+    "Year": 1999,
+    "GDP_Growth": 3.10409561549652,
+    "Inflation": 17.1664454201761,
+    "Trade_Openness": 24.7143682332999
+  },
+  {
+    "Year": 2000,
+    "GDP_Growth": 6.34586743997545,
+    "Inflation": 7.12125897172291,
+    "Trade_Openness": 29.4042344599492
+  },
+  {
+    "Year": 2001,
+    "GDP_Growth": 6.50036053396883,
+    "Inflation": 1.93529572095333,
+    "Trade_Openness": 20.2933456223411
+  },
+  {
+    "Year": 2002,
+    "GDP_Growth": 6.0064715363132,
+    "Inflation": 22.2247241495905,
+    "Trade_Openness": 25.6255617213052
+  },
+  {
+    "Year": 2003,
+    "GDP_Growth": 6.28880816146516,
+    "Inflation": 6.48943208673338,
+    "Trade_Openness": 26.4402280670553
+  },
+  {
+    "Year": 2004,
+    "GDP_Growth": 5.14088851762675,
+    "Inflation": 9.65754628605945,
+    "Trade_Openness": 30.4323376195052
+  },
+  {
+    "Year": 2005,
+    "GDP_Growth": 5.64351551343631,
+    "Inflation": 8.50585075933117,
+    "Trade_Openness": 35.8715914021946
+  },
+  {
+    "Year": 2006,
+    "GDP_Growth": 6.5314117467792,
+    "Inflation": 7.19912990114709,
+    "Trade_Openness": 36.2025936172703
+  },
+  {
+    "Year": 2007,
+    "GDP_Growth": 5.73527423664484,
+    "Inflation": 14.7542770780084,
+    "Trade_Openness": 34.4033361615632
+  },
+  {
+    "Year": 2008,
+    "GDP_Growth": 3.84674473121058,
+    "Inflation": 14.2971224481434,
+    "Trade_Openness": 36.7410978273835
+  },
+  {
+    "Year": 2009,
+    "GDP_Growth": -2.76770436599138,
+    "Inflation": 11.256758706301,
+    "Trade_Openness": 32.7808783344833
+  },
+  {
+    "Year": 2010,
+    "GDP_Growth": 3.85824195230107,
+    "Inflation": 12.9776663898014,
+    "Trade_Openness": 32.728309950035
+  },
+  {
+    "Year": 2011,
+    "GDP_Growth": -3.21353209253371,
+    "Inflation": 18.0966171221351,
+    "Trade_Openness": 27.512339023518
+  },
+  {
+    "Year": 2012,
+    "GDP_Growth": -17.0046884048945,
+    "Inflation": 35.5590574147024,
+    "Trade_Openness": 21.8561745247301
+  },
+  {
+    "Year": 2013,
+    "GDP_Growth": 1.95514463302422,
+    "Inflation": 36.5223449139154,
+    "Trade_Openness": 26.8585245020134
+  },
+  {
+    "Year": 2014,
+    "GDP_Growth": 4.66137954229873,
+    "Inflation": 36.9066427863595,
+    "Trade_Openness": 20.8451090041313
+  },
+  {
+    "Year": 2015,
+    "GDP_Growth": 1.91017689052751,
+    "Inflation": 16.9095706050977,
+    "Trade_Openness": 18.3782728546541
+  },
+  {
+    "Year": 2016,
+    "GDP_Growth": 3.46764218409288,
+    "Inflation": 17.750253831196,
+    "Trade_Openness": 15.2816698903461
+  },
+  {
+    "Year": 2017,
+    "GDP_Growth": 0.70925628476644,
+    "Inflation": 32.3516260968437,
+    "Trade_Openness": 17.8313898297102
+  },
+  {
+    "Year": 2018,
+    "GDP_Growth": -2.6809305497999,
+    "Inflation": 63.2925073455888,
+    "Trade_Openness": 21.8679187274323
+  },
+  {
+    "Year": 2019,
+    "GDP_Growth": -2.17825104530091,
+    "Inflation": 50.9940515002965,
+    "Trade_Openness": 26.1196204552625
+  },
+  {
+    "Year": 2020,
+    "GDP_Growth": -3.62980082410752,
+    "Inflation": 163.257782355458,
+    "Trade_Openness": 9.95514507626151
+  },
+  {
+    "Year": 2021,
+    "GDP_Growth": -1.8685204827207,
+    "Inflation": 359.093040778999,
+    "Trade_Openness": 4.12754863828426
+  },
+  {
+    "Year": 2022,
+    "GDP_Growth": -0.957816591119183,
+    "Inflation": 138.80846024176,
+    "Trade_Openness": 2.69883443585856
+  }
+]

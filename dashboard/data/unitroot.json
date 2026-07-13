@@ -1,0 +1,44 @@
+[
+  {
+    "Variable": "GDP_Growth",
+    "Form": "Level",
+    "ADF t-Statistic": -4.885235722175975,
+    "Approx. Prob.": 1.705618159486555e-05,
+    "Observations": 42.0
+  },
+  {
+    "Variable": "GDP_Growth",
+    "Form": "First Difference",
+    "ADF t-Statistic": -9.595939153627839,
+    "Approx. Prob.": 8.120615291318245e-12,
+    "Observations": 41.0
+  },
+  {
+    "Variable": "Inflation",
+    "Form": "Level",
+    "ADF t-Statistic": -2.8683157067004146,
+    "Approx. Prob.": 0.006557640716900126,
+    "Observations": 42.0
+  },
+  {
+    "Variable": "Inflation",
+    "Form": "First Difference",
+    "ADF t-Statistic": -7.29478743979999,
+    "Approx. Prob.": 8.467957002267212e-09,
+    "Observations": 41.0
+  },
+  {
+    "Variable": "Trade_Openness",
+    "Form": "Level",
+    "ADF t-Statistic": -1.4179696096605028,
+    "Approx. Prob.": 0.16394348417124904,
+    "Observations": 42.0
+  },
+  {
+    "Variable": "Trade_Openness",
+    "Form": "First Difference",
+    "ADF t-Statistic": -6.67611260792601,
+    "Approx. Prob.": 5.984312623219523e-08,
+    "Observations": 41.0
+  }
+]

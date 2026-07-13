@@ -1,0 +1,54 @@
+[
+  {
+    "Statistic": "Dependent Variable",
+    "Value": "D_GDP_Growth"
+  },
+  {
+    "Statistic": "Method",
+    "Value": "Least Squares"
+  },
+  {
+    "Statistic": "Included observations",
+    "Value": 42.0
+  },
+  {
+    "Statistic": "R-squared",
+    "Value": 0.4719434483555247
+  },
+  {
+    "Statistic": "Adjusted R-squared",
+    "Value": 0.4302547732256977
+  },
+  {
+    "Statistic": "S.E. of regression",
+    "Value": 5.4440009601288395
+  },
+  {
+    "Statistic": "Sum squared resid",
+    "Value": 1126.2115652475818
+  },
+  {
+    "Statistic": "Log likelihood",
+    "Value": -128.66326473335906
+  },
+  {
+    "Statistic": "F-statistic",
+    "Value": 11.320663150982778
+  },
+  {
+    "Statistic": "Prob(F-statistic)",
+    "Value": 1.9046592641180915e-05
+  },
+  {
+    "Statistic": "Durbin-Watson stat",
+    "Value": 1.9848989071196184
+  },
+  {
+    "Statistic": "Akaike info criterion",
+    "Value": 6.317298320636146
+  },
+  {
+    "Statistic": "Schwarz criterion",
+    "Value": 6.482790665234562
+  }
+]
